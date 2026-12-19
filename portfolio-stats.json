@@ -1,0 +1,8 @@
+{
+  "name": "OrangeHRM_Automation",
+  "tests": 5,
+  "result": "5 / 5",
+  "passed": 5,
+  "skipped": 0,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
